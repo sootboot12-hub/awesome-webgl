@@ -304,6 +304,7 @@ Processing Unit (GPU).
 
 ### WebAR
 * [encantar.js](https://github.com/alemart/encantar-js) - GPU-accelerated Augmented Reality library that works on any device (iOS, Android, desktops). Easy to use and requires no WebXR support.
+* [Bibo.js](https://github.com/sootboot12-hub/bibo.js) - Zero-install 6DoF WebAR game and SDK powered by a 17 KB no_std Rust/Wasm visual-inertial odometry engine (works on iOS Safari and Android without WebXR) and in-browser YOLOv10n detection.
 
 ### Legacy / Unmaintained
 
